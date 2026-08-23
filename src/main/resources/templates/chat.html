@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Multi GPT Tabs</title>
+    <link rel="stylesheet" th:href="@{/css/chat.css}">
+</head>
+<body>
+
+<div class="container">
+
+    <h2>AI Multi Assistant</h2>
+
+    <!-- Tabs -->
+    <div class="tabs">
+        <button class="tab active" onclick="switchTab('email')">Email GPT</button>
+        <button class="tab" onclick="switchTab('code')">Code GPT</button>
+        <button class="tab" onclick="switchTab('nik')">Nik GPT</button>
+    </div>
+
+    <!-- Chat Box -->
+    <div id="chatBox"></div>
+
+    <!-- Input -->
+    <div class="input-area">
+        <input id="input" type="text" placeholder="Type message..."/>
+        <button onclick="sendMessage()">Send</button>
+    </div>
+
+</div>
+
+<script th:src="@{/js/chat.js}"></script>
+</body>
+</html>
